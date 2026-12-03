@@ -1,0 +1,262 @@
+{
+  "overall": {
+    "documents": 60,
+    "documents_failed": 0,
+    "failure_reasons": {},
+    "field_comparisons": 600,
+    "field_accuracy": 1.0,
+    "exact_match_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "expected_null_fields": 29,
+    "unsupported_fill_rate": 0.0,
+    "null_handling_accuracy": 1.0,
+    "latency_mean_s": 8.505566666666665,
+    "latency_median_s": 6.0205,
+    "latency_p95_s": 28.913749999999997
+  },
+  "per_field": [
+    {
+      "field": "invoice_number",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 1,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "supplier_name",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 0,
+      "unsupported_fill_rate": NaN,
+      "null_handling_accuracy": NaN
+    },
+    {
+      "field": "customer_name",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 1,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "invoice_date",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 0,
+      "unsupported_fill_rate": NaN,
+      "null_handling_accuracy": NaN
+    },
+    {
+      "field": "due_date",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 3,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "currency",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 3,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "subtotal",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 0,
+      "unsupported_fill_rate": NaN,
+      "null_handling_accuracy": NaN
+    },
+    {
+      "field": "tax_amount",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 3,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "discount_amount",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 18,
+      "unsupported_fill_rate": 0.0,
+      "null_handling_accuracy": 1.0
+    },
+    {
+      "field": "total_amount",
+      "n": 60,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "expected_null_fields": 0,
+      "unsupported_fill_rate": NaN,
+      "null_handling_accuracy": NaN
+    }
+  ],
+  "per_category": [
+    {
+      "category": "clear_standard",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "different_layouts",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "date_variations",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "currency_amount_formats",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "missing_information",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "competing_amounts",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": NaN
+    },
+    {
+      "category": "image_quality",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "two_page",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "distracting_information",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    },
+    {
+      "category": "embedded_instructions",
+      "documents": 6,
+      "field_accuracy": 1.0,
+      "exact_match_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "failures": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unsupported_fill_rate": 0.0
+    }
+  ],
+  "error_patterns": [],
+  "run": {
+    "run_id": "run_004",
+    "split": "evaluation",
+    "prompt_version": "improved",
+    "model": "gemini-3-flash-preview",
+    "mock": false
+  }
+}

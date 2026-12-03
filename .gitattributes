@@ -1,0 +1,5 @@
+# Prompt hashes are stored in prompts/frozen.json, so line endings must not change on checkout
+prompts/*.txt text eol=lf
+
+# Case files: store and check out byte for byte (each run records their hash)
+data/**/cases.jsonl -text

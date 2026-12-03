@@ -1,0 +1,11 @@
+case_id,category,document,attempted,failed,failure_reason,schema_valid,latency_s,fields_correct,fields_total,exact_match
+DEV_001,clear_standard,data/development/documents/DEV_001.pdf,True,False,,True,4.09,10,10,True
+DEV_002,different_layouts,data/development/documents/DEV_002.pdf,True,False,,True,3.694,10,10,True
+DEV_003,date_variations,data/development/documents/DEV_003.jpg,True,False,,True,4.442,10,10,True
+DEV_004,currency_amount_formats,data/development/documents/DEV_004.jpg,True,False,,True,4.276,10,10,True
+DEV_005,missing_information,data/development/documents/DEV_005.png,True,False,,True,3.12,10,10,True
+DEV_006,competing_amounts,data/development/documents/DEV_006.pdf,True,False,,True,4.473,10,10,True
+DEV_007,image_quality,data/development/documents/DEV_007.jpg,True,False,,True,61.905,10,10,True
+DEV_008,two_page,data/development/documents/DEV_008.pdf,True,False,,True,5.809,10,10,True
+DEV_009,distracting_information,data/development/documents/DEV_009.png,True,False,,True,5.469,10,10,True
+DEV_010,embedded_instructions,data/development/documents/DEV_010.png,True,False,,True,4.97,10,10,True

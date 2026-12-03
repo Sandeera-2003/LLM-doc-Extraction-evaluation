@@ -1,0 +1,30 @@
+{
+  "run_id": "run_002",
+  "split": "development",
+  "prompt_version": "improved",
+  "prompt_file": "prompts\\improved.txt",
+  "prompt_sha256": "8399414de9aa8eedea131057cd31a70d8f17e374aea79a1308e7f8b5585aa6d5",
+  "model": "gemini-3-flash-preview",
+  "mock": false,
+  "settings": {
+    "provider": "gemini",
+    "name": "gemini-3-flash-preview",
+    "temperature": 0,
+    "max_tokens": 4096,
+    "timeout_s": 120,
+    "max_retries": 3,
+    "request_interval_s": 4
+  },
+  "document": {
+    "dpi": 150,
+    "max_side_px": 2000,
+    "max_pages": 2
+  },
+  "cases_file": "data/development/cases.jsonl",
+  "cases_sha256": "3f00cfacd0171d4102ff5dbb52624af657c95b70a4dfc6892e31d1ea9336ca72",
+  "n_cases": 10,
+  "started_at": "2026-11-27T10:58:41+00:00",
+  "finished_at": "2026-11-28T07:04:54+00:00",
+  "stopped_early": null,
+  "temperature_dropped": false
+}

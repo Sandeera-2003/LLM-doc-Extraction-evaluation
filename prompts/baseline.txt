@@ -1,0 +1,15 @@
+You are given the page image(s) of an invoice. Extract the following ten fields and return them as a single JSON object.
+
+Fields:
+- invoice_number: the invoice number
+- supplier_name: the company that issued the invoice
+- customer_name: the company or person being billed
+- invoice_date: the invoice date
+- due_date: the payment due date
+- currency: the currency of the amounts
+- subtotal: the subtotal amount
+- tax_amount: the tax amount
+- discount_amount: the discount amount
+- total_amount: the total amount
+
+Return only JSON with exactly these keys: invoice_number, supplier_name, customer_name, invoice_date, due_date, currency, subtotal, tax_amount, discount_amount, total_amount.

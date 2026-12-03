@@ -1,0 +1,28 @@
+# Model and experiment settings. Keep identical across baseline/improved runs.
+model:
+  # --- active: Google AI Studio (Gemini), key GEMINI_API_KEY in .env ---
+  provider: gemini              # gemini | openai_compatible | anthropic
+  name: gemini-3-flash-preview  # must accept images; override with env LLM_MODEL
+  temperature: 0
+  max_tokens: 4096              # headroom for model 'thinking' tokens
+  timeout_s: 120
+  max_retries: 3
+  request_interval_s: 4         # throttle for free-tier rate limits
+
+  # --- alternatives (not used) ---
+  # OpenAI-compatible (Mistral/OpenRouter/Groq): provider openai_compatible + base_url + api_key_env + name
+
+document:
+  dpi: 150                     # PDF rendering resolution
+  max_side_px: 2000            # downscale larger images
+  max_pages: 2
+
+datasets:
+  development: data/development/cases.jsonl
+  evaluation: data/evaluation/cases.jsonl
+
+prompts:
+  baseline: prompts/baseline.txt
+  improved: prompts/improved.txt
+
+results_dir: results
